@@ -10,7 +10,7 @@ import {
 } from 'react-native';
 import Icon from 'react-native-vector-icons/MaterialIcons';
 import { useColorScheme } from 'react-native';
-import BottomTabs from '../components/BottomTabs'
+import BottomTabs from '../../components/BottomTabs'
 
 const SettingsScreen = () => {
   const isDarkMode = useColorScheme() === 'dark';
